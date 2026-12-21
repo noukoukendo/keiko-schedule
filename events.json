@@ -80,6 +80,62 @@
       "endTime": "20:00",
       "location": "",
       "note": ""
+    },
+    {
+      "date": "2027-01-07",
+      "title": "稽古（工学部）",
+      "startTime": "18:30",
+      "endTime": "20:00",
+      "location": "",
+      "note": ""
+    },
+    {
+      "date": "2027-01-09",
+      "title": "稽古（工学部）",
+      "startTime": "09:30",
+      "endTime": "11:00",
+      "location": "",
+      "note": ""
+    },
+    {
+      "date": "2027-01-14",
+      "title": "稽古（工学部）",
+      "startTime": "18:30",
+      "endTime": "20:00",
+      "location": "",
+      "note": ""
+    },
+    {
+      "date": "2027-01-16",
+      "title": "OB稽古会（工学部）",
+      "startTime": "12:30",
+      "endTime": "14:00",
+      "location": "",
+      "note": ""
+    },
+    {
+      "date": "2027-01-21",
+      "title": "稽古（工学部）",
+      "startTime": "18:30",
+      "endTime": "20:00",
+      "location": "",
+      "note": ""
+    },
+    {
+      "date": "2027-01-28",
+      "title": "稽古（工学部）",
+      "startTime": "18:30",
+      "endTime": "20:00",
+      "location": "",
+      "note": ""
+    },
+    {
+      "date": "2027-01-30",
+      "title": "稽古（工学部）",
+      "startTime": "09:30",
+      "endTime": "11:00",
+      "location": "",
+      "note": ""
     }
   ]
 }
